@@ -1,0 +1,36 @@
+[global]
+benchmark = "SPY"
+default_currency = "USD"
+
+tickers = [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "TSLA",
+    "JPM",
+    "BRK_B",
+    "XOM",
+    "JNJ",
+    "V",
+    "GLD",
+    "SPY",
+    "QQQ",
+    "VTI"
+]
+
+[portfolio]
+tickers = [
+    "AAPL",
+    "NVDA",
+    "MSFT",
+    "VTI",
+]
+
+[watchlist]
+tickers = [
+    "TSLA",
+    "AMD",
+]
